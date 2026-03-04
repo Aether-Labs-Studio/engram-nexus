@@ -4,10 +4,10 @@
   "description": "Visualizing Engram observations as a knowledge graph",
   "version": "1.4.0",
   "publisher": "ALLC84",
-  "icon": "resources/icon.png",
+  "icon": "resources/icon.jpg",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ALLC84/engram-nexus"
+    "url": "https://github.com/Aether-Labs-Studio/engram-nexus"
   },
   "license": "MIT",
   "keywords": [
